@@ -1,0 +1,9 @@
+
+
+CANTEEN FOOD MENU
+
+1. Idli - Rs. 20
+2. Dosa - Rs. 40
+3. Fried Rice - Rs. 60
+4. Sandwich - Rs. 50
+5. Juice - Rs. 30
